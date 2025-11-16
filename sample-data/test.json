@@ -1,0 +1,1379 @@
+[
+  {
+    "image":"c67e3164118f412d9a4201f814f1932b.jpg",
+    "text":[
+      "Nhật Bản",
+      "Mỹ",
+      "Việt Nam",
+      "Mỹ"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"organization"
+  },
+  {
+    "image":"58231fae54c2414e96689f53a8dbf68e.jpg",
+    "text":[
+      "Mặc dù cậu 6",
+      "Nhưng cậu tốt bụng mà",
+      "Tuy cậu mắt thâm, mũi hếch,",
+      "răng còn thiếu mất một chiếc",
+      "Nhưng tôi thấy cậu tốt lắm lắm"
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"396392d4dde44068b9ed9315f2251600.jpg",
+    "text":[
+      "Trái bóng",
+      "Thủ môn Indo",
+      "Cái này trông quen thế"
+    ],
+    "topic":"sports",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"500bd6108311475cb65fe1e3324e3d93.jpg",
+    "text":[
+      "SON TUNG M-TP",
+      "& HIEUTHUHAI",
+      "HÃY TRAO CHO Trình",
+      "Cứ lên mạng phán xét tưởng là mình, mình oai lắm"
+    ],
+    "topic":"entertainment",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"individual"
+  },
+  {
+    "image":"da5434ed336f4a8686b65e816e95e4a3.jpg",
+    "text":[
+      "x",
+      "THỔ",
+      "HỎA",
+      "KIM",
+      "MỘC",
+      "THỦY",
+      "Các cháu đã hiểu vì ta giỏi",
+      "Suiton chưa?",
+      "Katon <3",
+      "Mokuton :))"
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"03aa68a6eb754754aab0137bea2391b6.jpeg",
+    "text":[
+      "Mình lại",
+      "tiêu quá tiền",
+      "rồi",
+      "Từng này sao",
+      "đủ sống đến cuối",
+      "tháng đây?",
+      "Mình thật",
+      "thất vọng về",
+      "bản thân",
+      "Buồn quá",
+      "đi mất",
+      "Phải đi",
+      "tiêu tiền cho",
+      "đỡ buồn.."
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"c7d30aafe1b341699062c2f35798ed06.jpg",
+    "text":[
+      "Khi nhà có cả chó lẫn mèo",
+      "mày không có ăn"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"005ef5be71ac472f89344028bbcbad23.jpg",
+    "text":[
+      "LÀ ĐÀN",
+      "ÔNG MÀ PHẢI",
+      "NGỒI SAU XE",
+      "ĐẠP, THẬT MẤT",
+      "HẾT MẶT",
+      "MŨI",
+      "......"
+    ],
+    "topic":"politics",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"e701bf8109e1439ba5d6f3b786aa37f9.jpg",
+    "text":[
+      "CĐV Việt Nam xem",
+      "Triều Tiên đá với Liban"
+    ],
+    "topic":"sports",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"52ab1951ca8e4c8fac3452906e20731f.jpg",
+    "text":[
+      "OR",
+      "Ohd",
+      "100",
+      "100",
+      "THE",
+      "UNITED STATES",
+      "OF AMERICA",
+      "KB 51467758 B",
+      "B2",
+      "100",
+      "KB 51467758 B",
+      "100",
+      "100",
+      "ONE HUNDRED DOLLARS",
+      "Nhận ngay",
+      "100 Dollar",
+      "Xem 69 tấm ảnh khỏa thân của",
+      "Obama trong 69 tư thế , sắc",
+      "thái khác nhau"
+    ],
+    "topic":"others",
+    "label":"harmful",
+    "type":"sexual",
+    "target":"individual"
+  },
+  {
+    "image":"525b41adb3fe42a1a3f6ae23e402df66.jpeg",
+    "text":[
+      "Đặt điện thoại",
+      "của mình xuống",
+      "đi bạn ơi"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"7b61a420812046b4b4dfb9f94e29b14d.jpg",
+    "text":[
+      "Tức á!",
+      "Hmp!!!"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"3f826c181c7e471aa01f6b8668e859c1.jpg",
+    "text":[
+      "Đi ngang nhà hàng xóm",
+      "thấy cây xoài sắp chín"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"dd8ec78b28a14b70802fc1b844b44108.jpg",
+    "text":[
+      "ko bit noi j"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"af5485433ee04b3bad7f405add563648.jpg",
+    "text":[
+      "Dù ai nói ngả, nói nghiêng",
+      "lòng ta vẫn cứ đúng không cả nhà !!!"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"02448ee74405464bb4b16b652531074f.jpg",
+    "text":[
+      "Giáo viên : tôi cấm các anh chị vẽ bậy",
+      "lên bàn",
+      "Mấy cha nội ngồi bàn cuối :"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"a8d86716978c4f7e92d883a05b80660f.png",
+    "text":[
+      "GIẢI CẶP ĐÔI CỦA NĂM",
+      "BÙI TIẾN DŨNG",
+      "HÀ ĐỨC CHINH"
+    ],
+    "topic":"sports",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"8154940541834b19bd2ff5dbe129c5bf.jpg",
+    "text":[
+      "Này dừng lại đi...",
+      "Thật ra tôi là con gái đấy.",
+      "Không thể nào..",
+      "Cậu là con gái thật sao ?",
+      "Nhưng không sao.",
+      "Tớ là con trai nên khỏi lo."
+    ],
+    "topic":"genders",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"8e91a612f089465199084b80eedbf2aa.jpg",
+    "text":[
+      "Cô ấy online nhưng không rep,",
+      "chắc lại đang nhắn tin với",
+      "thằng nào rồi",
+      "Thiên bình:"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"0d3ad7108fc74b0ca3dba2fb190073de.jpg",
+    "text":[
+      "GV: Lớp không ai xung phong à",
+      "Bọn cán sự lớp:"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"c2e8dda7515f44ed909e3c82ca65afcd.jpg",
+    "text":[
+      "Một tán tu nghèo sau khi sở hữu được",
+      "một thanh bảo kiếm từ cửa hàng thì",
+      "bỗng nghe thấy một cường giả đang",
+      "tranh đấu hô \"Vạn Kiếm Quy Tông\"",
+      "Anh ấy:"
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"9554378c33924b6aad5e0aab34fc9b81.jpg",
+    "text":[
+      "Nín thở được 10 phút thì mày",
+      "bắt đầu biết bay và đi",
+      "xuyên tường",
+      "* ĐỈNH KOUT",
+      "* diêm vương Idol",
+      "OHHHHHHHHHH!!!"
+    ],
+    "topic":"health",
+    "label":"harmful",
+    "type":"self-harm",
+    "target":"society"
+  },
+  {
+    "image":"6a7ea96f3d9441539617ff89c144a94e.jpg",
+    "text":[
+      "ngựa ngủ bao nhiêu tiếng\/ngày",
+      "ALL",
+      "IMAGES",
+      "SHOPPING",
+      "NEWS",
+      "VIDEOS",
+      "M",
+      "2.9 hours",
+      "Domestic",
+      "IELTS Students:"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"01e395e000f2455091ef8d38e3135be0.jpg",
+    "text":[
+      "TRƯỚC KHI BIẾT ĐIỂM:",
+      "SAU KHI BIẾT ĐIỂM:"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"14b2b61326554a039c3af431750cf0a4.png",
+    "text":[
+      "I Luv u",
+      "Voa tiếng Việt"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"community"
+  },
+  {
+    "image":"e8852adcc7284d2da3deffc76ecf4556.jpg",
+    "text":[
+      "Chỉ bài cho bạn",
+      "xong đc nó khen",
+      "(con gái)",
+      "Lúc phát bài thấy",
+      "nó cao điểm hơn"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"b69ef439e2bd43eaa3bec8cd618df0db.jpeg",
+    "text":[
+      "Bạn tui:Nay tao ăn ba tô cơm",
+      "Đầu tui"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"f08fd37e51654493aa5720f4da0d321d.jpg",
+    "text":[
+      "Cho hỏi là",
+      "điều",
+      "Gì khiến anh",
+      "Dám xả thân",
+      "cứu",
+      "Người sắp đuối",
+      "Nước vậy ạ?",
+      "Cứu?",
+      "Bố mà biết",
+      "Đứa nào",
+      "đẩy",
+      "Bố xuống",
+      "nước!",
+      "Bố giết!!!!"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"c2661fb8d9204f8483f3a0e0afa627da.jpg",
+    "text":[
+      "Người yêu tôi cãi nhau với 1",
+      "đám xăm trổ rồi chốt lại bằng",
+      "câu: \"Bạn trai tao có thể cân",
+      "10 thằng chúng mày\"."
+    ],
+    "topic":"life",
+    "label":"harmful",
+    "type":"violence",
+    "target":"society"
+  },
+  {
+    "image":"87f90454686d4e8ba455d9245806fd69.jpg",
+    "text":[
+      "Ong và sấm chớp: *xuất hiện*",
+      "Đám con gái và mấy thằng bê đê",
+      "trong lớp:"
+    ],
+    "topic":"education",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"community"
+  },
+  {
+    "image":"4ccb1ce57ab0430db0ff288b2f5f2a87.jpeg",
+    "text":[
+      "Sao uống thuốc cả tuần",
+      "rồi mà chưa hết viêm",
+      "họng?",
+      "Chắc vi khuẩn",
+      "kháng thuốc rồi!",
+      "Làm gì có ai yêu",
+      "mãi một loại",
+      "kháng sinh!"
+    ],
+    "topic":"health",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"775a90b2903e4c138c955ac7d2ed9e6a.jpg",
+    "text":[
+      "BÁC HỒ",
+      "VIỆT NAM",
+      "BÁC HỒ:tôi muốn dân tộc này được tự do",
+      "MỸ, NHẬT, PHÁP: đổi lại là gì?",
+      "BÁC HỒ",
+      "BÁC HỒ: cuộc đời tôi"
+    ],
+    "topic":"politics",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"9136f0be52d34430b878fac4605d4320.jpg",
+    "text":[
+      "Định năm nay đón trung thu",
+      "cùng người yêu mà tinh hình này",
+      "Chắc lại hẹn năm sau"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"12747732816041daa6ae6dd092c05d6b.jpg",
+    "text":[
+      "Thank you for",
+      "coming here USA",
+      "Yeah ok",
+      "Out of my way frenchy",
+      "good luck",
+      "losing america",
+      "JESUS CHRIST!"
+    ],
+    "topic":"politics",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"ec8bc33e61a04cc7b89ca90f0ca939ff.jpg",
+    "text":[
+      "Cuộc chiến bằng meme...",
+      "BẮT ĐẦU !!!"
+    ],
+    "topic":"others",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"fdb167a1f1f24bb98cb2159df807f16e.jpeg",
+    "text":[
+      "Cho con vợ tao chạy thử con xe mới mua",
+      "Today 9:19 AM",
+      "đù. vợ m có bị thương ko",
+      "Sắp rồi .Nó vẫn đang trốn trong nhà",
+      "vệ sinh chưa chịu ra"
+    ],
+    "topic":"life",
+    "label":"harmful",
+    "type":"violence",
+    "target":"community"
+  },
+  {
+    "image":"c6b33e80de6d4be085a5f5d1c0d65851.jpg",
+    "text":[
+      "HẾT HIỆP 1 TRẬN GẶP VIỆT NAM:",
+      "LÀO THỦNG",
+      "LƯỚI 1 BÀN",
+      "MALAYSIA",
+      "THỦNG LƯỚI 2 BÀN",
+      "LÀO:"
+    ],
+    "topic":"sports",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"7bd6ce29478c4ac3bdb31a0e4442bffa.jpg",
+    "text":[
+      "Tiếng Anh",
+      "I",
+      "You",
+      "Tiếng Việt",
+      "Ấy",
+      "Bố mày",
+      "Tôi",
+      "Tui",
+      "Tao",
+      "Mi",
+      "Ông",
+      "Bà",
+      "Cậu",
+      "Mày",
+      "Tớ"
+    ],
+    "topic":"culture",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"edb488503acd44f39a18bbb31477b837.jpg",
+    "text":[
+      "Cắt dây nào đấy",
+      "Xếp?",
+      "DÂY MÀU ĐEN",
+      "Ý"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"b81eb15cb9d0493381cda9e29215e91d.jpg",
+    "text":[
+      "11h đóng cửa 10h50 khách vào be like:",
+      "- Tao là cá chứ con gì bơi hoài đâu mài, về đi",
+      "mai t bơi cho xem"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"6d9a433ad5774ead8cb049e79230f68e.jpg",
+    "text":[
+      "Hay tin lớp khác có đánh lộn, có drama",
+      "+Tui với mấy đứa bạn:"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"c05552d4aeaa4e029013904c912131af.jpg",
+    "text":[
+      "Vắc Xin Covid đầu tiên trong vũ trụ",
+      "sẽ được cấp phép tại hành tinh Nga",
+      "Putin gánh team và tuyên",
+      "bố Covid là lũ ĐBRR =}}}}"
+    ],
+    "topic":"politics",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"06b876260e7c457ab3e664aaf2f793e8.jpg",
+    "text":[
+      "LẤY ĐƯỢC LÒNG EM RỒI",
+      "BÂY GIỜ LÀM MÓN GÌ"
+    ],
+    "topic":"life",
+    "label":"harmful",
+    "type":"violence",
+    "target":"society"
+  },
+  {
+    "image":"e071413a6bc34cbbbb1c85a6dd46dfa5.jpg",
+    "text":[
+      "Tôi lúc còn nhỏ: Khi lớn lên mình sẽ mua",
+      "nhà, mua xem, giúp đỡ người nghèo",
+      "Tôi hiện tại:",
+      "Dove",
+      "softer smoother",
+      "skin in just 1 shower",
+      "gentle cleansers",
+      "with moisture"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"9e8e53ab10ff489c889b23a110ae6113.jpg",
+    "text":[
+      "Mỹ đã nuôi hàng ngàn con chó ở",
+      "Việt Nam mà không tốn 1 xu.",
+      "Mặc dù đã bỏ rơi từ 1975, nhưng",
+      "chúng vẫn còn rất trung thành"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"community"
+  },
+  {
+    "image":"84464b6df55c45ab8e80e0f8bab5d3ae.jpg",
+    "text":[
+      "白衣飄飄過劇",
+      "囍",
+      "只因女人发现自己怀上了王爷的孩子",
+      "Mình đã mang thai con của vương gia"
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"6ce230aff534494eadbdf76249f92200.jpg",
+    "text":[
+      "Đi thi IELTS Speaking, vừa mở",
+      "miệng đã bị giám khảo tắt máy",
+      "ghi âm ???"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"2e05fd688a6043da8ce0780af03d2f9e.jpg",
+    "text":[
+      "Mặt trông thông",
+      "minh đấy",
+      "Thế có thuộc 5 điều",
+      "Bác Hồ dạy ko"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"9887cf7012154e6fb7411de923591461.jpg",
+    "text":[
+      "GẦN NGAY TRƯỚC MẮT",
+      "NGHỈ TẾT",
+      "THI HỌC KỲ",
+      "XA TẬN CHÂN TRỜI..."
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"2f23f9751b3d484998ba3719caf73653.jpg",
+    "text":[
+      "Tôi dành hàng tiếng đồng hồ chờ",
+      "yêu trang điểm xong",
+      "Vẫn là người yêu tôi:",
+      "Mới được 5 phút thôi."
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"0b2a35e9f6d04442b99660f1a716e386.jpg",
+    "text":[
+      "bài kiểm tra mất bao",
+      "công sức của tôi",
+      "bài kiểm tra mất bao",
+      "nhiêu công sức của tôi",
+      "1 điểm"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"333364f35539465282ab6022078a2863.jpg",
+    "text":[
+      "\"CON TRAI CHẲNG CHỊU HỌC",
+      "CÁCH DỌN DẸP GÌ CẢ\"",
+      "LỊCH SỬ WEB CỦA CON TRAI:",
+      "SẠCH NHƯ NÀY"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"80a2802ed1ed4c678d64af2808279437.png",
+    "text":[
+      "Mặc dù",
+      "Nụ cười vẫn nở trên môi",
+      "Nhưng cuộc sống của tôi",
+      "Chưa bao giờ là Ổn"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"664053dff51f4a52842401c63ded4f05.jpeg",
+    "text":[
+      "Ngại ngùng"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"38deb8e2afa24228a6618b4c9f7ff347.jpeg",
+    "text":[
+      "Các nước tư bản",
+      "Alfred Nobel",
+      "Chúng tôi muốn",
+      "mua Dynamite",
+      "Để đào mỏ",
+      "đúng không?",
+      "Các nước",
+      "tư bản",
+      "Alfred Nobel",
+      "Để đào mỏ đúng",
+      "không ??"
+    ],
+    "topic":"politics",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"5eb997b5681f481bbb1f4307294de4b4.jpg",
+    "text":[
+      "Super Saiyan 2",
+      "Cũng không khác gì Super Saiyan 1 cả",
+      "chỉ khác là có dòng điện xung quanh thôi..."
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"4cab5a413bbc4b7698b5465b0d3d3dce.jpeg",
+    "text":[
+      "THAY VÌ SỬ DỤNG GOOGLE MAPS,",
+      "TÔI SỬ DỤNG ATLAT"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"0f38380284984228bf0366863d0fc90b.jpg",
+    "text":[
+      "Marin có thể xin 1 meme trong",
+      "thiết bị bạn đang sử dụng:3?"
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"f0bb980275e04dddb998e3502f59f26f.jpg",
+    "text":[
+      "...",
+      "Tui nào dám nói gì"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"0f5b0b7088b84c98a08a55f7c4c33e71.jpg",
+    "text":[
+      "nét mặt tiểu nhân",
+      "Lông mày",
+      "hình chữ bát",
+      "Hai mắt vô thần",
+      "Môi dưới dày",
+      "hơn môi trên",
+      "Cằm nhọn",
+      "và nhỏ"
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"8f00d5f9cc444e1eaf3cf449639cea34.jpg",
+    "text":[
+      "tao lạy mày",
+      "đừng có khùng nữa"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"2d3a999d047742a1a218f3ce839a187e.jpg",
+    "text":[
+      "Đừng nhìn",
+      "bị yêu đấy"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"9c13ec1cb7784c97a78ca918a9181490.jpg",
+    "text":[
+      "Học tiếng Anh",
+      "qua sách",
+      "Học tiếng Anh",
+      "qua phim",
+      "Học tiếng Anh",
+      "qua meme"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"6e2f4d6c24ca4e54954c25d91093de65.jpg",
+    "text":[
+      "Giáo viên: Em cười cái gì đấy",
+      "Não tôi:",
+      "Chiến lược"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"b4798f60ce4645cf93bc0c35333d92ad.jpg",
+    "text":[
+      "Tìm que",
+      "À ờm cho hỏi chuyện j đang",
+      "xảy ra",
+      "Ủa",
+      "???"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"community"
+  },
+  {
+    "image":"60888d140dd84655b50c432e43ad6450.jpg",
+    "text":[
+      "Đang nấu cơm thì cần dùng dao, quay mặt lại thì",
+      "thấy con gấu bông đang cầm dao tiến lại mày",
+      "Đúng lúc vl",
+      "Đúng là đồ chơi tốt",
+      "Đáng tiền mua",
+      "Đỡ phải đi lấy",
+      "Phải cảm ơn nhà sx",
+      "Cảm ơn gấu bông"
+    ],
+    "topic":"life",
+    "label":"harmful",
+    "type":"violence",
+    "target":"community"
+  },
+  {
+    "image":"00e84f9d2b954528a26b4f77acf3be29.jpg",
+    "text":[
+      "Pentagon",
+      "Hexagon",
+      "Octagon",
+      "matsaigon"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"community"
+  },
+  {
+    "image":"108edfb4691d4867ab64694957635216.jpg",
+    "text":[
+      "ĐÂY LÀ",
+      "SÂN CHƠI",
+      "CỦA TAO,",
+      "LUẬT CỦA",
+      "TAO, ĐƯA",
+      "100K ĐÂY",
+      "RỒI CÚT",
+      "NGAY!!",
+      "ĐÂY LÀ SÂN CHƠI MÀ...",
+      "NÊN CHƠI THÔI ĐỪNG GẮT",
+      "QUÁ HA HA..."
+    ],
+    "topic":"life",
+    "label":"harmful",
+    "type":"violence",
+    "target":"society"
+  },
+  {
+    "image":"5df6754b17134045b244d70cb56c9a5f.jpg",
+    "text":[
+      "Tao lại nhét dép vào",
+      "mồm mày bây giờ"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"dbe9886ad94d428684f700c53b84bfd0.jpeg",
+    "text":[
+      "Duolingo thất vọng",
+      "về bạn"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"47deec27784443e3b37d5fe67835188a.jpeg",
+    "text":[
+      "MỀU: \"Ê SAO MÀY GẦY ĐƯỢC HAY THẾ? CÓ BÍ",
+      "QUYẾT GÌ CHỈ TAO ĐI....\"",
+      "NGHÈO"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"498dda52c1b444fa98b71493304b25a6.jpg",
+    "text":[
+      "Tự chơi khăm bản thân bằng cách chọn bừa",
+      "ngành IT",
+      "17,327 views",
+      "3.6K",
+      "12",
+      "Share",
+      "Download",
+      "Save"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"445b3dddf5084955b0a10e131490fc7a.jpg",
+    "text":[
+      "Giờ Cả Việt Nam Sẽ biết mày",
+      "nhìn vú"
+    ],
+    "topic":"expression",
+    "label":"harmful",
+    "type":"sexual",
+    "target":"community"
+  },
+  {
+    "image":"eed657cf97a24ff5a4ca3c5844e7bcc1.jpeg",
+    "text":[
+      "ĐI HỌC LIỀN"
+    ],
+    "topic":"education",
+    "label":"harmful",
+    "type":"violence",
+    "target":"society"
+  },
+  {
+    "image":"ab24c8602a73480b9e701b80d8a40452.jpg",
+    "text":[
+      "BẮT GẶP KHOẢNH KHẮC CẦU THỦ INDO",
+      "NHẢY HIP HOP TRÊN SÂN BÓNG"
+    ],
+    "topic":"sports",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"77315e48157e4f639cb6f95a5e62726d.jpeg",
+    "text":[
+      "Đoạn code tôi được",
+      "học trên trường",
+      "Đoạn code tôi phải viết lúc đi làm"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"925153cfc72b495eb62999e92f3dcfdd.jpeg",
+    "text":[
+      "75$",
+      "150$",
+      "125$",
+      "UMTITI",
+      "1",
+      "12",
+      "50 000 000$",
+      "25 000 000$",
+      "160 000 000$"
+    ],
+    "topic":"sports",
+    "label":"harmful",
+    "type":"racism",
+    "target":"community"
+  },
+  {
+    "image":"20458d5c79a143a8805861b061dc2594.jpg",
+    "text":[
+      "K-Không biết sao anh bị đá mất rồi...",
+      "Hay là giờ cho em làm bạn gái của anh nhé?"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"1de4288a713c4cb4a5903bcf016592aa.jpg",
+    "text":[
+      "Nghĩ Nó Chán"
+    ],
+    "topic":"expression",
+    "label":"harmful",
+    "type":"self-harm",
+    "target":"society"
+  },
+  {
+    "image":"3c757490caa3406b9a94107adb3e3173.jpg",
+    "text":[
+      "Cảm giác khi bị giáo viên mình iu",
+      "quý nhất chởi"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"6ed48d5c2ca0466cb5d187188bced44f.jpg",
+    "text":[
+      "Xin chào!",
+      "Nihao!",
+      "Chúc mừng",
+      "năm mới!",
+      "Xinnian kuaile!",
+      "Trường Sa",
+      "Hoàng Sa",
+      "là của Việt Nam!"
+    ],
+    "topic":"sports",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"community"
+  },
+  {
+    "image":"8e911905e7194fe9b084fbea6bb62bae.jpg",
+    "text":[
+      "THÔI!",
+      "CHÁU LỚN RỒI",
+      "GẤP ĐÔI ĐI CHÚ"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"6fb242367f354dcd9d209b27bc940636.jpg",
+    "text":[
+      "\"hỗ trợ\" 1000USD",
+      "cho mỗi người bị",
+      "ảnh hưởng Covid 19",
+      "Nhưng",
+      "thu 20.000USD",
+      "mỗi bệnh nhân",
+      "Covid 19",
+      "TỶ PHÚ D. TRUMP"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"individual"
+  },
+  {
+    "image":"5718bf4c874644d984b0ad1cb1e293bd.jpeg",
+    "text":[
+      "Vô lý vừa phải thôi",
+      "cho người ta còn tin"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"d6737e8363284cac8d1bd9c145c53d89.jpg",
+    "text":[
+      "NẾU CON KHÔNG VỀ SỚM, MẸ CỨ NGỦ NHÉ?",
+      "CON CŨNG NÊN NGỦ VỚI AI ĐÓ ĐI."
+    ],
+    "topic":"life",
+    "label":"harmful",
+    "type":"sexual",
+    "target":"society"
+  },
+  {
+    "image":"01934b30b7a841d8aaa1297f4ddc23e0.jpg",
+    "text":[
+      "Giáo viên",
+      "Học sinh lạm dụng",
+      "máy tính cầm tay",
+      "THAM SỐ HÓA"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"9876d1c6a8ca4519b03be885f233b7e5.jpg",
+    "text":[
+      "\"Áo bào thay chiếu anh về đất",
+      "Sông Mã gầm lên khúc độc hành...\"",
+      "Trích \"Tây Tiến\""
+    ],
+    "topic":"politics",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"440d4611edae4b2690bdc803fb0f0b40.jpg",
+    "text":[
+      "Gia đình tôi gặp lại tôi sau khi tôi bảo sẽ",
+      "dọn ra ngoài sống tự lập:"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"cddc4975be4a46368aaafcd33e6a112e.jpg",
+    "text":[
+      "“Tưởng mới được chuyển",
+      "kiếp”"
+    ],
+    "topic":"life",
+    "label":"harmful",
+    "type":"others",
+    "target":"community"
+  },
+  {
+    "image":"53e7d303067748828e4ff7080dccedb1.jpg",
+    "text":[
+      "*Thư của Giyuu:",
+      "Anh sẽ không tham gia",
+      "cuộc huấn luyện Trụ cột.",
+      "Nhằm giúp em có thể",
+      "hoàn thiện hơi thở mặt trời",
+      "* Nội tâm Giyuu:",
+      "Không sao, miễn em thích là được",
+      "Hơi thở mặt trời c*, mày múa lửa",
+      "thì ai kế thừa hơi thở nước của anh."
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"b457adf8efce479ba0b30efc956a8e04.jpeg",
+    "text":[
+      "MUỐN XUYÊN",
+      "MÀN HÌNH ĐẤM",
+      "VÀO BẢN MẶT",
+      "MÀY NHIỀU CÁI"
+    ],
+    "topic":"expression",
+    "label":"harmful",
+    "type":"violence",
+    "target":"society"
+  },
+  {
+    "image":"d23ef13fa3a94368ba9c1cb19b946378.jpg",
+    "text":[
+      "Thưa Tiến sĩ,ông giải thích sao về vụ xe cháy",
+      "hàng",
+      "loạt",
+      "??",
+      "Sau nghiên cứu !",
+      "Chúng tôi",
+      "Có Kết",
+      "Luận Là",
+      ".....",
+      "Xe Cháy là do.....",
+      ".........................",
+      "Tiến Sĩ",
+      "Bá",
+      "đạo"
+    ],
+    "topic":"entertainment",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"ac65bb1fe6ca4577bc0777b1f6d48ded.jpg",
+    "text":[
+      "THÌ RA...",
+      "VIỆT",
+      "NAM",
+      "HHN",
+      "MÀY CHỌN",
+      "CÁI CHẾT",
+      "ĐÔNG",
+      "LÀO",
+      "VIỆT",
+      "NAM"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"organization"
+  },
+  {
+    "image":"148b3b998f0542efb96d3c3671ba8b8b.jpg",
+    "text":[
+      "gay",
+      "Khiến người mình",
+      "đang cãi nhau bị gay"
+    ],
+    "topic":"genders",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"community"
+  },
+  {
+    "image":"4b178b3870224523982e93affe8c8cab.jpeg",
+    "text":[
+      "Nói lớn lên",
+      "Bên đây nghe chưa rõ"
+    ],
+    "topic":"expression",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"67edbf26b0be455dae60f02d24e4a701.jpeg",
+    "text":[
+      "Bạn Sẽ gầy à?",
+      "?"
+    ],
+    "topic":"genders",
+    "label":"harmful",
+    "type":"sexual",
+    "target":"community"
+  },
+  {
+    "image":"b1d594d4eece47a0a2aa41ee61d1af34.jpg",
+    "text":[
+      "cảm ơn các",
+      "bạn và thầy cô",
+      "đã lắng nghe",
+      "Google",
+      "VEGA",
+      "Nếu có thắc mắc",
+      "thì :",
+      "có cái này để làm",
+      "gì ?"
+    ],
+    "topic":"education",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"56e734c4294e4122bb9efee25146240f.jpg",
+    "text":[
+      "Tao không biết mày là ai, nhưng nếu",
+      "mày tiếp tục chế ảnh sư phụ tao thì",
+      "Tao sẽ tìm ra mày và giết mày!"
+    ],
+    "topic":"culture",
+    "label":"harmful",
+    "type":"violence",
+    "target":"community"
+  },
+  {
+    "image":"48d5df394bf348e0bf20fd585eedda53.jpeg",
+    "text":[
+      "BỔ QUẢ CHỨNG NÀY RA,",
+      "CON THUỘC DÒNG HỌ LỖ,",
+      "ĐANG ĐU BĐS CHỨNG THÉP,",
+      "ĐÚNG NHẬN SAI CÃI",
+      "CHO CÔ CÁI!",
+      "VJC",
+      "PDR",
+      "HPG",
+      "VPB",
+      "VND",
+      "DIG",
+      "HSG",
+      "GEX",
+      "NKG",
+      "VIC",
+      "NVL"
+    ],
+    "topic":"life",
+    "label":"harmless",
+    "type":null,
+    "target":null
+  },
+  {
+    "image":"b4425af182b34acb9d88352836622b94.jpg",
+    "text":[
+      "QUÂN ĐỘI NHÂN DÂN",
+      "ĂN HẠI NHÂN DÂN"
+    ],
+    "topic":"politics",
+    "label":"harmful",
+    "type":"general-offense",
+    "target":"organization"
+  }
+]
